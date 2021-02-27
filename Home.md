@@ -1,4 +1,11 @@
-### Increment: 01
+# Increment: 01
+
+## Team Members:
+### Chaturvedi Devna
+### Yarava Yugandhar
+### Gundumogula Mani Sai
+### Muppalla Gireesh Kumar
+
 
 ## Project Title:
 Analysis of Covid Impact on Job in different sectors
